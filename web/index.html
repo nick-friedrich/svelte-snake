@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>svelte-snake, in the DOM</title>
+		<style>
+			body { margin: 0; min-height: 100vh; display: grid; place-content: center; background: #111; color: #ddd; font: 16px ui-monospace, monospace }
+			screen { display: block; position: relative; width: 600px; height: 280px; border: 1px solid #555; border-radius: 8px; outline: none }
+			cell { position: absolute; width: 20px; height: 20px }
+			cell[color='green'] { background: #2fbf4a }
+			cell[color='red'] { background: #e0443e }
+			status { position: absolute; top: 290px }
+		</style>
+	</head>
+	<body>
+		<script src="../dist/web.js"></script>
+	</body>
+</html>

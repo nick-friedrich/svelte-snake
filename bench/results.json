@@ -1,0 +1,255 @@
+{
+	"svelte": "5.61.1",
+	"node": "v26.15.1",
+	"moves": 30,
+	"results": [
+		{
+			"length": 5,
+			"keyed": {
+				"writes": {
+					"mean": 9,
+					"min": 9,
+					"max": 9
+				},
+				"reads": {
+					"mean": 4,
+					"min": 4,
+					"max": 4
+				},
+				"fullBytes": {
+					"mean": 1670.4,
+					"min": 1666,
+					"max": 1675
+				},
+				"diffBytes": {
+					"mean": 30.9,
+					"min": 30,
+					"max": 31
+				},
+				"typicalMove": {
+					"createFragment": 1,
+					"createElement": 1,
+					"setAttribute": 3,
+					"insert": 3,
+					"getFirstChild": 1,
+					"getParent": 2,
+					"getNextSibling": 1,
+					"remove": 1
+				},
+				"medianMicroseconds": 2.7
+			},
+			"unkeyed": {
+				"writes": {
+					"mean": 5,
+					"min": 5,
+					"max": 5
+				},
+				"reads": {
+					"mean": 0,
+					"min": 0,
+					"max": 0
+				},
+				"fullBytes": {
+					"mean": 1670.4,
+					"min": 1666,
+					"max": 1675
+				},
+				"diffBytes": {
+					"mean": 30.9,
+					"min": 30,
+					"max": 31
+				},
+				"typicalMove": {
+					"setAttribute": 5
+				},
+				"medianMicroseconds": 2.5
+			}
+		},
+		{
+			"length": 65,
+			"keyed": {
+				"writes": {
+					"mean": 9,
+					"min": 9,
+					"max": 9
+				},
+				"reads": {
+					"mean": 4,
+					"min": 4,
+					"max": 4
+				},
+				"fullBytes": {
+					"mean": 1680.4,
+					"min": 1676,
+					"max": 1685
+				},
+				"diffBytes": {
+					"mean": 30.9,
+					"min": 30,
+					"max": 31
+				},
+				"typicalMove": {
+					"createFragment": 1,
+					"createElement": 1,
+					"setAttribute": 3,
+					"insert": 3,
+					"getFirstChild": 1,
+					"getParent": 2,
+					"getNextSibling": 1,
+					"remove": 1
+				},
+				"medianMicroseconds": 5.8
+			},
+			"unkeyed": {
+				"writes": {
+					"mean": 65,
+					"min": 65,
+					"max": 65
+				},
+				"reads": {
+					"mean": 0,
+					"min": 0,
+					"max": 0
+				},
+				"fullBytes": {
+					"mean": 1680.4,
+					"min": 1676,
+					"max": 1685
+				},
+				"diffBytes": {
+					"mean": 30.9,
+					"min": 30,
+					"max": 31
+				},
+				"typicalMove": {
+					"setAttribute": 65
+				},
+				"medianMicroseconds": 23.6
+			}
+		},
+		{
+			"length": 185,
+			"keyed": {
+				"writes": {
+					"mean": 9,
+					"min": 9,
+					"max": 9
+				},
+				"reads": {
+					"mean": 4,
+					"min": 4,
+					"max": 4
+				},
+				"fullBytes": {
+					"mean": 1700.4,
+					"min": 1696,
+					"max": 1705
+				},
+				"diffBytes": {
+					"mean": 30.9,
+					"min": 30,
+					"max": 31
+				},
+				"typicalMove": {
+					"createFragment": 1,
+					"createElement": 1,
+					"setAttribute": 3,
+					"insert": 3,
+					"getFirstChild": 1,
+					"getParent": 2,
+					"getNextSibling": 1,
+					"remove": 1
+				},
+				"medianMicroseconds": 12.6
+			},
+			"unkeyed": {
+				"writes": {
+					"mean": 185,
+					"min": 185,
+					"max": 185
+				},
+				"reads": {
+					"mean": 0,
+					"min": 0,
+					"max": 0
+				},
+				"fullBytes": {
+					"mean": 1700.4,
+					"min": 1696,
+					"max": 1705
+				},
+				"diffBytes": {
+					"mean": 30.9,
+					"min": 30,
+					"max": 31
+				},
+				"typicalMove": {
+					"setAttribute": 185
+				},
+				"medianMicroseconds": 66.1
+			}
+		},
+		{
+			"length": 365,
+			"keyed": {
+				"writes": {
+					"mean": 9,
+					"min": 9,
+					"max": 9
+				},
+				"reads": {
+					"mean": 4,
+					"min": 4,
+					"max": 4
+				},
+				"fullBytes": {
+					"mean": 1730.4,
+					"min": 1726,
+					"max": 1735
+				},
+				"diffBytes": {
+					"mean": 31.9,
+					"min": 31,
+					"max": 32
+				},
+				"typicalMove": {
+					"createFragment": 1,
+					"createElement": 1,
+					"setAttribute": 3,
+					"insert": 3,
+					"getFirstChild": 1,
+					"getParent": 2,
+					"getNextSibling": 1,
+					"remove": 1
+				},
+				"medianMicroseconds": 26.1
+			},
+			"unkeyed": {
+				"writes": {
+					"mean": 365,
+					"min": 365,
+					"max": 365
+				},
+				"reads": {
+					"mean": 0,
+					"min": 0,
+					"max": 0
+				},
+				"fullBytes": {
+					"mean": 1730.4,
+					"min": 1726,
+					"max": 1735
+				},
+				"diffBytes": {
+					"mean": 31.9,
+					"min": 31,
+					"max": 32
+				},
+				"typicalMove": {
+					"setAttribute": 365
+				},
+				"medianMicroseconds": 133.5
+			}
+		}
+	]
+}

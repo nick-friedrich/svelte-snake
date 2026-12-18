@@ -1,0 +1,21 @@
+{
+  "name": "svelte-snake",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Snake in a terminal, written as a Svelte component with a custom renderer",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npm run -s build && node dist/terminal.js",
+    "log": "npm run -s build && node dist/terminal.js --log",
+    "unkeyed": "npm run -s build && node dist/terminal.js --log --unkeyed",
+    "broken": "npm run -s build && NODE_ENV=development node dist/broken.js",
+    "bench": "npm run -s build && node dist/bench.js",
+    "test": "npm run -s build && node --test dist/test.js",
+    "web": "npm run -s build && open web/index.html"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "svelte": "5.61.1"
+  }
+}
