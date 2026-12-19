@@ -52,3 +52,7 @@ one only sends less to the terminal.
 
 `npm run bench` also times each move. That covers game logic, Svelte and the node tree, but not
 painting, and varies by machine.
+
+## License
+
+[MIT](LICENSE)
